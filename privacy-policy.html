@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light dark">
-  <title>Privacy Policy — Artha</title>
+  <title>Privacy Policy — Sienna</title>
   <style>
     :root {
       --bg-light: #f8f5ef;
@@ -198,8 +198,8 @@
   <div class="wrap">
     <header>
       <a class="brand" href="./index.html">
-        <img src="./artha-icon.png" alt="Artha app icon" width="44" height="44" fetchpriority="high">
-        <span>Artha</span>
+        <img src="./artha-icon.png" alt="Sienna app icon" width="44" height="44" fetchpriority="high">
+        <span>Sienna</span>
       </a>
       <nav aria-label="Primary">
         <ul>
@@ -210,19 +210,19 @@
     </header>
 
     <main>
-      <h1>Privacy Policy for Artha</h1>
+      <h1>Privacy Policy for Sienna</h1>
       <p class="meta">Package ID: <code>com.astro007.artha</code> · Effective Date: November 25, 2026</p>
 
       <div class="promise">
-        <strong>Our Local-First, Non-Commercial Guarantee:</strong> Artha is a free, ad-free, non-commercial personal finance application. We operate <strong>zero developer servers</strong> and collect <strong>no SMS data, no bank account credentials, and no personal financial data</strong>. Everything stays on your device, with optional encrypted backups stored solely in your own personal Google Drive.
+        <strong>Our Local-First, Non-Commercial Guarantee:</strong> Sienna is a free, ad-free, non-commercial personal finance application. We operate <strong>zero developer servers</strong> and collect <strong>no SMS data, no bank account credentials, and no personal financial data</strong>. Everything stays on your device, with optional encrypted backups stored solely in your own personal Google Drive.
       </div>
 
       <h2>1. Data We Collect</h2>
-      <p><strong>None.</strong> Artha does not collect, transmit, rent, or sell any personal or financial data to the developer or any third party. There are no analytics SDKs, no ad networks, no crash-telemetry uploads, and no cloud accounts operated by Artha.</p>
+      <p><strong>None.</strong> Sienna does not collect, transmit, rent, or sell any personal or financial data to the developer or any third party. There are no analytics SDKs, no ad networks, no crash-telemetry uploads, and no cloud accounts operated by Sienna.</p>
 
       <h2>2. SMS &amp; Notification Permissions (<code>READ_SMS</code>, <code>RECEIVE_SMS</code>, Notification Access)</h2>
       <ul>
-        <li><strong>Purpose (Core Functionality):</strong> When you explicitly grant SMS or payment notification access after reviewing the in-app disclosure, Artha reads transactional bank, card, and UPI debit/credit alerts to automatically build your monthly expense ledger, account overview, and spending analytics.</li>
+        <li><strong>Purpose (Core Functionality):</strong> When you explicitly grant SMS or payment notification access after reviewing the in-app disclosure, Sienna reads transactional bank, card, and UPI debit/credit alerts to automatically build your monthly expense ledger, account overview, and spending analytics.</li>
         <li><strong>Strictly Local Processing:</strong> All SMS parsing, deduplication, and optional on-device categorization run 100% locally inside your phone's private SQLite database. Personal conversations and one-time passwords (OTPs) are ignored.</li>
         <li><strong>Zero Server Transmission:</strong> Raw SMS messages and parsed transactions are never sent to any external server.</li>
         <li><strong>Optional Alternative:</strong> Granting SMS permission is completely optional. You may decline SMS access at any time and import bank PDF, Excel (<code>.xls</code> / <code>.xlsx</code>), or CSV statements locally instead.</li>
@@ -231,15 +231,15 @@
       <h2>3. Optional Google Drive Backup &amp; Google API Limited Use Disclosure</h2>
       <p>If you choose to connect a Google Account inside <strong>Vault &amp; AI</strong> to back up your ledger:</p>
       <ul>
-        <li>Artha requests only the non-sensitive <code>https://www.googleapis.com/auth/drive.appdata</code> scope (along with basic <code>email</code> and <code>profile</code> display labels).</li>
-        <li>Backups are stored inside your own hidden Google Drive application data folder (<code>appDataFolder</code>). Artha cannot view, modify, or delete any of your other Google Drive files, Docs, or Photos.</li>
+        <li>Sienna requests only the non-sensitive <code>https://www.googleapis.com/auth/drive.appdata</code> scope (along with basic <code>email</code> and <code>profile</code> display labels).</li>
+        <li>Backups are stored inside your own hidden Google Drive application data folder (<code>appDataFolder</code>). Sienna cannot view, modify, or delete any of your other Google Drive files, Docs, or Photos.</li>
         <li>Your Google Drive backup is encrypted with your vault passphrase when provided, and moves directly between your device and Google's Drive API — never through any developer server.</li>
-        <li>Artha's use and transfer of information received from Google APIs strictly adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
+        <li>Sienna's use and transfer of information received from Google APIs strictly adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</li>
       </ul>
 
       <h2>4. Optional Financial Email Sync, Location, Offline Group Sync &amp; Local AI</h2>
       <ul>
-        <li><strong>Financial Email &amp; Investment Sync (Optional, Explicit Consent):</strong> If you choose to connect a mailbox via direct TLS IMAP or import local <code>.eml</code> files, Artha opens a strictly read-only session (<code>EXAMINE</code>) directly from your device to your mail provider (zero developer servers) to parse selected bank/UPI alerts, NSE/BSE/mutual fund confirmations, and bank statements. Any optional PDF Auto-Unlock details (such as Name, DOB, or PAN) are stored strictly locally on your device to unlock password-protected statements in memory and are never uploaded or shared.</li>
+        <li><strong>Financial Email &amp; Investment Sync (Optional, Explicit Consent):</strong> If you choose to connect a mailbox via direct TLS IMAP or import local <code>.eml</code> files, Sienna opens a strictly read-only session (<code>EXAMINE</code>) directly from your device to your mail provider (zero developer servers) to parse selected bank/UPI alerts, NSE/BSE/mutual fund confirmations, and bank statements. Any optional PDF Auto-Unlock details (such as Name, DOB, or PAN) are stored strictly locally on your device to unlock password-protected statements in memory and are never uploaded or shared.</li>
         <li><strong>Location (Optional):</strong> Only used locally if enabled to tag where you made an expense so you can recall purchases on your own device.</li>
         <li><strong>Offline Splitwise Group Sync (Bluetooth / Nearby / Quick Share):</strong> When you explicitly open Group Sync with travel companions, only the shared expenses for that specific group are exchanged peer-to-peer offline — your personal bank ledger, emails, and SMS are never included.</li>
         <li><strong>On-Device AI:</strong> Optional local categorization runs via Android's built-in System AI (AICore / Gemini Nano) or a user-configured localhost/LAN AI server with zero cloud transmission.</li>
@@ -249,19 +249,19 @@
       <p>You maintain complete ownership and control of your financial records:</p>
       <ul>
         <li>All data is stored locally in your device's private app storage, optionally protected by an in-app PIN lock.</li>
-        <li>You can clear transactions at any time via <strong>Vault &amp; AI → Start Clean Vault</strong>, or delete all local data by uninstalling Artha.</li>
-        <li>You can revoke Artha's Google Drive access or delete its hidden app backup anytime via your <a href="https://myaccount.google.com/permissions">Google Account Permissions</a> or Google Drive → Settings → Manage Apps.</li>
+        <li>You can clear transactions at any time via <strong>Vault &amp; AI → Start Clean Vault</strong>, or delete all local data by uninstalling Sienna.</li>
+        <li>You can revoke Sienna's Google Drive access or delete its hidden app backup anytime via your <a href="https://myaccount.google.com/permissions">Google Account Permissions</a> or Google Drive → Settings → Manage Apps.</li>
       </ul>
 
       <h2>6. Children's Privacy</h2>
-      <p>Artha is a personal financial ledger intended for adults and does not knowingly collect any personal information from children.</p>
+      <p>Sienna is a personal financial ledger intended for adults and does not knowingly collect any personal information from children.</p>
 
       <h2>7. Contact</h2>
-      <p>If you have any questions about this Privacy Policy or Artha's local-first architecture, please contact the developer at <a href="mailto:sangeethkumar.vm@gmail.com">sangeethkumar.vm@gmail.com</a>.</p>
+      <p>If you have any questions about this Privacy Policy or Sienna's local-first architecture, please contact the developer at <a href="mailto:sangeethkumar.vm@gmail.com">sangeethkumar.vm@gmail.com</a>.</p>
     </main>
 
     <footer>
-      Artha (<code>com.astro007.artha</code>) · Local-First Personal Finance · Zero Cloud Servers
+      Sienna (<code>com.astro007.artha</code>) · Local-First Personal Finance · Zero Cloud Servers
     </footer>
   </div>
 </body>
